@@ -1,6 +1,6 @@
 # Análise UCI
 
-Este repositório contém um projeto de análise de dados e predição (possivelmente relacionado a desempenho estudantil/notas), utilizando dados do repositório UCI.
+Este repositório contém um projeto de análise de dados e predição (relacionado a desempenho estudantil/notas), utilizando dados do repositório UCI.
 
 ## Estrutura do Projeto
 
